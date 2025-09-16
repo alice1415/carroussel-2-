@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Carrossel Flores Roxas</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  <style>
+    :root {
+      --tst: bottom 0.5s ease 0s;
+      --dark: #E6E6E6EE;
+    }
+    body {
+      background: linear-gradient(135deg, #3d0066, #8e44ad, #dcb0ff);
+      font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+
+    .swiper {
+      width: 100%;
+      padding: 60px 0;
+    }
+
+    .swiper-slide {
+      width: 400px;
+      height: 500px;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+      transition: transform 0.4s ease;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .swiper-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover; /* faz a imagem preencher sem distorcer */
+      border-radius: 20px;
+    }
+
+    .swiper-slide-active {
+      transform: scale(1.05);
+    }
+
+    .swiper-3d .swiper-slide-shadow-left {
+      background-image: linear-gradient(to left, #000, #0000);
+      border-radius: 20px;
+    }
+
+    .swiper-3d .swiper-slide-shadow-right {
+      background-image: linear-gradient(to right, #000, #0000);
+      border-radius: 20px;
+    }
+
+    .swiper-pagination-bullet {
+      background: #fff;
+      opacity: 0.6;
+      transition: all 0.5s ease;
+    }
+
+    .swiper-pagination-bullet-active {
+      background: #ffeb3b;
+      width: 30px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  
+  <div class="swiper">
+    <div class="swiper-wrapper">
+      <!-- Suas imagens -->
+      <div class="swiper-slide">
+        <img src="transferir (6).jpeg" alt="Flor Roxa 1">
+      </div>
+      <div class="swiper-slide">
+        <img src="transferir (7).jpeg" alt="Flor Roxa 2">
+      </div>
+      <div class="swiper-slide">
+        <img src="transferir (8).jpeg" alt="Flor Roxa 3">
+      </div>
+      <div class="swiper-slide">
+        <img src="transferir (9).jpeg" alt="Flor Roxa 4">
+      </div>
+      <div class="swiper-slide">
+        <img src="transferir (10).jpeg" alt="Flor Roxa 5">
+      </div>
+    </div>
+    <div class="swiper-pagination"></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    var swiper = new Swiper(".swiper", {
+      effect: "coverflow",
+      loop: true,
+      grabCursor: true,
+      centeredSlides: true,
+      slidesPerView: "auto",
+      coverflowEffect: {
+        rotate: 50,
+        stretch: 0,
+        depth: 120,
+        modifier: 1,
+        slideShadows: true
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true
+      },
+      breakpoints: {
+        320: { slidesPerView: 1 },
+        580: { slidesPerView: 2 },
+        768: { slidesPerView: 3 },
+        992: { slidesPerView: 3.5 },
+        1200: { slidesPerView: 4 }
+      }
+    });
+  </script>
+
+</body>
+</html>
